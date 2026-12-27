@@ -3,7 +3,8 @@
 Aplikasi desktop offline berbasis **Electron**, **React + TypeScript**, **Three.js**, dan **Blender Python API (Cycles)** untuk mengimpor model 3D, pratinjau material & pencahayaan secara real-time, UV mapping / Smart Auto Unwrap, serta melakukan Texture Baking secara otomatis.
 
 ---
-
+## Screenshots
+---
 ## Fitur Utama
 
 - **Model Import (FBX & OBJ)**
