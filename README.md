@@ -4,6 +4,15 @@ Aplikasi desktop offline berbasis **Electron**, **React + TypeScript**, **Three.
 
 ---
 ## Screenshots
+<p align="center">
+  <img src="screenshots/main-panel.png" width="48%" alt="Main Panel" />
+  <img src="screenshots/light-panel.png" width="48%" alt="Lighting Panel" />
+</p>
+
+<p align="center">
+  <img src="screenshots/settings.png" width="48%" alt="Settings Panel" />
+  <img src="screenshots/lighting-result.png" width="48%" alt="Lighting Result" />
+</p>
 ---
 ## Fitur Utama
 
