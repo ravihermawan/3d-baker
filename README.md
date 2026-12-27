@@ -2,7 +2,6 @@
 
 Aplikasi desktop offline berbasis **Electron**, **React + TypeScript**, **Three.js**, dan **Blender Python API (Cycles)** untuk mengimpor model 3D, pratinjau material & pencahayaan secara real-time, UV mapping / Smart Auto Unwrap, serta melakukan Texture Baking secara otomatis.
 
----
 ## Screenshots
 <p align="center">
   <img src="screenshots/main-panel.png" width="48%" alt="Main Panel" />
@@ -14,7 +13,7 @@ Aplikasi desktop offline berbasis **Electron**, **React + TypeScript**, **Three.
   <img src="screenshots/lighting-result.png" width="48%" alt="Lighting Result" />
 </p>
 
----
+
 ## Fitur Utama
 
 - **Model Import (FBX & OBJ)**
@@ -42,7 +41,6 @@ Aplikasi desktop offline berbasis **Electron**, **React + TypeScript**, **Three.
 - **Pengaturan & Updater**
   - Auto-detect & validasi lokasi executable Blender, penyimpanan konfigurasi otomatis, tema Dark/Light & warna aksen, kustomisasi shortcut keyboard, serta **Check Version & GitHub Releases Updater**.
 
----
 
 ## Tech Stack
 
@@ -52,7 +50,6 @@ Aplikasi desktop offline berbasis **Electron**, **React + TypeScript**, **Three.
 - **Baking Engine:** Blender Python API (`bpy` / Cycles)
 - **Package Manager:** `pnpm`
 
----
 
 ## Menjalankan & Build (Development)
 
@@ -73,9 +70,8 @@ pnpm run build
 pnpm run dist
 ```
 
----
-
 ## Rilis Update ke GitHub
+
 
 1. Naikkan `"version"` di `package.json` (contoh: `1.0.1`).
 2. Jalankan `pnpm run dist` untuk menghasilkan file installer `.exe` di folder `release/`.
